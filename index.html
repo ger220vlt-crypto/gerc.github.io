@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>High Five Coffee — Спешелти-кофейня в Сергиевом Посаде | Меню и атмосфера</title>
+  <meta name="description" content="High Five Coffee (Сергиев Посад, ул. Вознесенская, 32А) — дружелюбная кофейня со спешелти-зерном, авторскими рафами «Малина и ваниль» и «Инжир и лаванда», фильтром, свежей выпечкой и тёплым неоном." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='28 0 68 64'%3E%3Crect x='28' y='0' width='68' height='64' rx='15' fill='%23231915'/%3E%3Cpath d='M35.2 46.2C38.5 42.8 42.6 39.2 43 34.5C43.3 30.2 41.6 23.5 41.6 20C41.6 18.2 43.8 18.2 44.3 20.2L46 27.5L47.2 15.6C47.4 13.6 49.6 13.7 49.7 15.8L49.9 28L50.4 15.2C50.5 13.1 52.8 13.2 52.9 15.4L53 28.2C53.2 21.5 53.2 17.5 53.5 16.5C54 14.8 55.5 16.2 55 19.5L53.8 33.8C55.4 31.4 57.5 28.6 59.4 29C61 29.4 60.4 31.6 58.6 33.8C55.2 38.2 50.8 43.5 44.5 48.8C41.8 51.1 39.6 53 39.3 52.3C38.9 51.5 42.2 48 46.8 44.2C50.2 41.3 50.4 39 48.2 35C46.8 32.4 46.2 29.8 46 27.5' fill='none' stroke='%23FFF3DF' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M88.8 48.2C82.5 43.4 74.2 38 69.2 33.4C66.2 30.6 62.6 26.8 61.6 25C60.8 23.5 62.8 22.8 64.6 24L68.6 26.8C69.2 19.5 69.8 10.5 70.8 5.4C71.2 3.5 73.2 3.6 73.5 5.8C74 10.2 74.2 18.2 74.5 27.2M73.5 6.4C75.6 8.6 77.4 13.5 76.8 18.2C76.4 21 75 23.8 74.6 27.4L90.2 36.6' fill='none' stroke='%23FFF3DF' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Oranienbaum (высокий антиквенный шрифт в стиле референса) + Manrope + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Oranienbaum&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- SVG-спрайт: Точный оригинальный логотип High Five Coffee -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="neon-glow" x="-45%" y="-45%" width="190%" height="190%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="blur1" />
+        <feGaussianBlur in="SourceGraphic" stdDeviation="4.8" result="blur2" />
+        <feColorMatrix in="blur2" type="matrix"
+          values="1 0 0 0 0.14
+                  0.82 0 0 0 0.06
+                  0.52 0 0 0 0
+                  0 0 0 0.68 0" result="warmGlow" />
+        <feMerge>
+          <feMergeNode in="warmGlow" />
+          <feMergeNode in="blur1" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <!-- Точный непрерывный контур двух ладоней официального логотипа High Five Coffee -->
+      <g id="official-high-five-hands">
+        <!-- Левая ладонь с фирменной непрерывной петлёй внутри ладони -->
+        <path d="M35.2 46.2 C38.5 42.8 42.6 39.2 43.0 34.5 C43.3 30.2 41.6 23.5 41.6 20.0 C41.6 18.2 43.8 18.2 44.3 20.2 L46.0 27.5
+                 L47.2 15.6 C47.4 13.6 49.6 13.7 49.7 15.8 L49.9 28.0
+                 L50.4 15.2 C50.5 13.1 52.8 13.2 52.9 15.4 L53.0 28.2
+                 C53.2 21.5 53.2 17.5 53.5 16.5 C54.0 14.8 55.5 16.2 55.0 19.5 L53.8 33.8
+                 C55.4 31.4 57.5 28.6 59.4 29.0 C61.0 29.4 60.4 31.6 58.6 33.8
+                 C55.2 38.2 50.8 43.5 44.5 48.8 C41.8 51.1 39.6 53.0 39.3 52.3 C38.9 51.5 42.2 48.0 46.8 44.2
+                 C50.2 41.3 50.4 39.0 48.2 35.0 C46.8 32.4 46.2 29.8 46.0 27.5"
+              fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Правая ладонь в профиль -->
+        <path d="M88.8 48.2 C82.5 43.4 74.2 38.0 69.2 33.4 C66.2 30.6 62.6 26.8 61.6 25.0 C60.8 23.5 62.8 22.8 64.6 24.0 L68.6 26.8
+                 C69.2 19.5 69.8 10.5 70.8 5.4 C71.2 3.5 73.2 3.6 73.5 5.8 C74.0 10.2 74.2 18.2 74.5 27.2
+                 M73.5 6.4 C75.6 8.6 77.4 13.5 76.8 18.2 C76.4 21.0 75.0 23.8 74.6 27.4 L90.2 36.6"
+              fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- 1. HEADER (Шапка с центральным оригинальным логотипом в эстетике референса) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <nav class="header-nav header-nav--left" aria-label="Разделы меню">
+        <a href="#menu" class="header-nav__link">Меню</a>
+        <a href="#novelties" class="header-nav__link">Новинки</a>
+        <a href="#bakery" class="header-nav__link">Выпечка</a>
+      </nav>
+
+      <!-- Оригинальный логотип High Five Coffee по центру -->
+      <a href="#top" class="official-logo" aria-label="High Five Coffee — на главную">
+        <svg class="official-logo__hands" viewBox="32 2 62 53" aria-hidden="true">
+          <use href="#official-high-five-hands" filter="url(#neon-glow)" />
+        </svg>
+        <span class="official-logo__wordmark">
+          <span class="official-logo__title">HIGH FIVE</span>
+          <span class="official-logo__sub" aria-label="coffee"><span>c</span><span>o</span><span>f</span><span>f</span><span>e</span><span>e</span></span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav class="header-nav header-nav--right" aria-label="О кофейне и контакты">
+          <a href="#about" class="header-nav__link">О нас</a>
+          <a href="#reviews" class="header-nav__link">Отзывы</a>
+          <a href="#contacts" class="header-nav__link">Контакты</a>
+        </nav>
+
+        <button type="button" class="btn btn--caramel btn--header js-open-preorder" data-drink="Раф «Малина и ваниль» (350 мл)">
+          Предзаказ
+        </button>
+
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer__inner">
+        <ul class="mobile-drawer__nav">
+          <li><a href="#menu" class="mobile-drawer__link">Меню напитков</a></li>
+          <li><a href="#novelties" class="mobile-drawer__link">Хиты и новинки</a></li>
+          <li><a href="#bakery" class="mobile-drawer__link">Свежая выпечка</a></li>
+          <li><a href="#about" class="mobile-drawer__link">О кофейне</a></li>
+          <li><a href="#reviews" class="mobile-drawer__link">Отзывы гостей</a></li>
+          <li><a href="#contacts" class="mobile-drawer__link">Контакты</a></li>
+        </ul>
+        <div class="mobile-drawer__meta">
+          <p class="mobile-drawer__status"><span class="status-dot"></span> Ежедневно с 10:00 до 22:00</p>
+          <p class="mobile-drawer__addr">Сергиев Посад, ул. Вознесенская, 32А (1 этаж)</p>
+          <button type="button" class="btn btn--caramel btn--full js-open-preorder" data-drink="Капучино (300 мл)">
+            Предзаказ к приходу
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO-СЕКЦИЯ: Центральная плашка отодвигается вправо, а слева из неё выезжает карта! -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero__bg">
+        <img src="assets/images/hero-coffee.jpg" alt="Свежесваренный капучино с латте-артом, круассан, синнабон и кофейные зёрна на деревянном столе" class="hero__img" fetchpriority="high" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero-showcase" id="heroShowcase">
+          <!-- Интерактивная карта, выезжающая СЛЕВА из-под кремового квадрата -->
+          <div class="hero-map-panel" id="heroMapPanel" aria-hidden="true">
+            <div class="hero-map-panel__top">
+              <span class="hero-map-panel__badge">
+                <span class="ya-pin">Я</span> High Five Coffee на карте
+              </span>
+              <button type="button" class="hero-map-panel__close" id="closeHeroMapBtn" aria-label="Свернуть карту">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              </button>
+            </div>
+
+            <div class="hero-map-panel__viewport" id="interactiveMapViewport">
+              <!-- Интерактивная масштабируемая карта центра Сергиева Посада (ул. Вознесенская, 32А) -->
+              <div class="hero-map-canvas" id="heroMapCanvas">
+                <svg viewBox="0 0 520 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема расположения High Five Coffee: Сергиев Посад, ул. Вознесенская, 32А">
+                  <rect width="520" height="310" fill="#EFE6DA" />
+                  <!-- Парковые и зелёные зоны -->
+                  <path d="M0 0 H155 V84 Q110 96 0 78 Z" fill="#D7E3D4" />
+                  <rect x="358" y="182" width="142" height="106" rx="12" fill="#D7E3D4" />
+                  <rect x="26" y="196" width="96" height="88" rx="10" fill="#DFD5C7" />
+
+                  <!-- Городские кварталы -->
+                  <rect x="104" y="96" width="84" height="68" rx="7" fill="#E3D7C7" />
+                  <rect x="334" y="24" width="118" height="58" rx="7" fill="#E3D7C7" />
+                  <rect x="334" y="100" width="116" height="64" rx="7" fill="#E3D7C7" />
+                  <rect x="144" y="198" width="82" height="76" rx="7" fill="#E3D7C7" />
+
+                  <!-- Здание ТРК «Счастливая 7Я» — Вознесенская ул., 32А -->
+                  <rect x="218" y="102" width="94" height="70" rx="9" fill="#DFC6AD" stroke="#A86B43" stroke-width="2" />
+                  <text x="265" y="121" font-family="Manrope, sans-serif" font-size="8" font-weight="700" fill="#5E4639" text-anchor="middle">ТРК «СЧАСТЛИВАЯ 7Я»</text>
+
+                  <!-- Ж/Д Вокзал Сергиев Посад (ориентир рядом — 4 мин пешком) -->
+                  <rect x="248" y="212" width="88" height="46" rx="7" fill="#DDD0BF" stroke="#B7A38E" stroke-width="1.2" />
+                  <text x="292" y="234" font-family="Manrope, sans-serif" font-size="7.8" font-weight="700" fill="#5D4B40" text-anchor="middle">Ж/Д ВОКЗАЛ</text>
+                  <text x="292" y="245" font-family="Manrope, sans-serif" font-size="7" fill="#7A6659" text-anchor="middle">4 мин пешком</text>
+
+                  <!-- Уличная сеть Сергиева Посада -->
+                  <!-- Пр-т Красной Армии (западнее) -->
+                  <path d="M76 0 L52 310" stroke="#FBF8F3" stroke-width="16" />
+                  <path d="M76 0 L52 310" stroke="#E5D8C7" stroke-width="1" stroke-dasharray="5 5" />
+                  <!-- Вознесенская улица -->
+                  <path d="M204 0 L204 310" stroke="#FFFFFF" stroke-width="15" />
+                  <!-- Кооперативная улица -->
+                  <path d="M0 88 L520 88" stroke="#FFFFFF" stroke-width="13" />
+                  <!-- Сергиевская улица / Вокзальная пл. -->
+                  <path d="M0 184 L520 184" stroke="#FAF6F0" stroke-width="12" />
+                  <path d="M324 0 L324 184" stroke="#F8F3EC" stroke-width="10" />
+
+                  <!-- Пешеходный маршрут от вокзала до кофейни -->
+                  <path d="M248 232 H204 V142 H234" fill="none" stroke="#2E5A44" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round" />
+
+                  <!-- Названия улиц -->
+                  <text x="199" y="54" font-family="Manrope, sans-serif" font-size="8.5" font-weight="700" fill="#695449" transform="rotate(-90 199 54)">ВОЗНЕСЕНСКАЯ УЛ.</text>
+                  <text x="61" y="156" font-family="Manrope, sans-serif" font-size="8" font-weight="700" fill="#7A665A" transform="rotate(-86 61 156)">ПР-Т КРАСНОЙ АРМИИ</text>
+                  <text x="392" y="85" font-family="Manrope, sans-serif" font-size="8.2" font-weight="700" fill="#695449" text-anchor="middle">КООПЕРАТИВНАЯ УЛ.</text>
+                  <text x="135" y="181" font-family="Manrope, sans-serif" font-size="7.8" font-weight="600" fill="#7A665A" text-anchor="middle">СЕРГИЕВСКАЯ УЛ.</text>
+                  <text x="82" y="36" font-family="Manrope, sans-serif" font-size="8" font-weight="700" fill="#3B5F4B" text-anchor="middle">← К Лавре (10 мин)</text>
+
+                  <!-- Пульсирующий пин High Five Coffee (Вознесенская, 32А) -->
+                  <circle cx="265" cy="144" r="22" fill="rgba(200, 125, 85, 0.22)" class="map-pin-pulse" />
+                  <circle cx="265" cy="144" r="11" fill="rgba(168, 107, 67, 0.34)" />
+                  <circle cx="265" cy="144" r="7" fill="#FC3F1D" stroke="#FFFFFF" stroke-width="2.5" />
+
+                  <!-- Плашка маркера -->
+                  <g transform="translate(203, 155)">
+                    <rect width="124" height="23" rx="11.5" fill="#231915" />
+                    <text x="62" y="15" font-family="Manrope, sans-serif" font-size="9.2" font-weight="700" fill="#FFF5E6" text-anchor="middle">HIGH FIVE • д. 32А</text>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Кнопки масштаба карты (+ / −) -->
+              <div class="hero-map-zoom" aria-label="Масштаб карты">
+                <button type="button" class="hero-map-zoom__btn" id="mapZoomIn" aria-label="Приблизить карту">+</button>
+                <button type="button" class="hero-map-zoom__btn" id="mapZoomOut" aria-label="Отдалить карту">−</button>
+              </div>
+            </div>
+
+            <div class="hero-map-panel__footer">
+              <div class="hero-map-panel__info">
+                <strong>Сергиев Посад, ул. Вознесенская, 32А</strong>
+                <span>1 этаж, ТРК «Счастливая 7Я» • 10:00–22:00 • +7 (903) 103-40-70</span>
+              </div>
+              <a href="https://yandex.ru/maps/?ll=38.133178%2C56.303876&z=17&pt=38.133178,56.303876,pm2rdm"
+                 target="_blank" rel="noopener noreferrer" class="hero-map-panel__route">
+                Маршрут ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Центральный кремовый квадрат (при нажатии «Как нас найти» сдвигается вправо) -->
+          <div class="hero-card" id="heroCard">
+            <span class="hero-card__eyebrow">Сергиев Посад • Спешелти-кофейня</span>
+            <h1 class="hero-card__title" id="heroTitle">Ощути вкус бодрости</h1>
+            <p class="hero-card__sub">Дай пять отличному кофе в High Five Coffee</p>
+            <p class="hero-card__desc">
+              Авторская обжарка, любимые рафы «Малина и ваниль» и «Инжир и лаванда», свежая выпечка и уютный зал с живыми растениями и тёплым неоном.
+            </p>
+            <div class="hero-card__actions">
+              <a href="#menu" class="btn btn--caramel">Смотреть меню</a>
+              <button type="button" class="btn btn--outline-dark" id="toggleHeroMapBtn" aria-expanded="false" aria-controls="heroMapPanel">
+                <svg class="btn__pin-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 17.5s-5.5-4.4-5.5-9A5.5 5.5 0 0 1 15.5 8.5c0 4.6-5.5 9-5.5 9z"/><circle cx="10" cy="8.5" r="2"/>
+                </svg>
+                <span id="toggleHeroMapText">Как нас найти</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Плавная арка перехода как в референсе -->
+      <div class="hero__arch" aria-hidden="true">
+        <svg viewBox="0 0 1440 76" preserveAspectRatio="none">
+          <path d="M0 76 L0 52 Q720 -16 1440 52 L1440 76 Z" fill="#44342B" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3. БЛОК ПРЕИМУЩЕСТВ («Что делает нас особенными» в эстетике референса) -->
+    <section class="benefits" id="about" aria-labelledby="benefitsTitle">
+      <div class="container">
+        <h2 class="display-heading reveal-up" id="benefitsTitle">Что делает нас особенными</h2>
+
+        <div class="benefits-grid">
+          <article class="benefit-item reveal-up">
+            <div class="benefit-item__ring">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M18.5 14C13.8 15.2 11 20.5 12.2 26.2C13.4 31.9 18.2 35.5 22.9 34.3C27.6 33.1 30.4 27.8 29.2 22.1C28 16.4 23.2 12.8 18.5 14ZM19.2 16.5C21.8 21.2 19.6 27.4 22.2 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M29.5 14.5C33.8 15.8 36.5 20.8 35.2 26C34.2 30 31.2 32.8 27.8 33.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M25 11C25 8 28 6.5 31.5 6.5C31.5 10 28.5 12 25 11Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="benefit-item__title">Спешелти-зерно двух кофемолок</h3>
+            <p class="benefit-item__desc">Сладкая Бразилия и яркая альтернатива от Сова, QQ Coffee и Harvest</p>
+          </article>
+
+          <article class="benefit-item reveal-up">
+            <div class="benefit-item__ring">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M13 33C13 21 22 14 35 14C35 27 28 35 16 35C14.5 35 13 34 13 33Z" fill="currentColor" fill-opacity="0.9"/>
+                <path d="M13 34C19 28 25 23 32 18" stroke="#44342B" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-item__title">Свежая выпечка и десерты</h3>
+            <p class="benefit-item__desc">Ручной работы к утреннему капучино, фильтру или чаю каждый день</p>
+          </article>
+
+          <article class="benefit-item reveal-up">
+            <div class="benefit-item__ring">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M15 23V18C15 15.2 17.2 13 20 13H28C30.8 13 33 15.2 33 18V23H15Z" fill="currentColor" fill-opacity="0.9"/>
+                <path d="M11 22.5C11 21.1 12.1 20 13.5 20C14.9 20 16 21.1 16 22.5V28H32V22.5C32 21.1 33.1 20 34.5 20C35.9 20 37 21.1 37 22.5V31C37 32.7 35.7 34 34 34H14C12.3 34 11 32.7 11 31V22.5Z" fill="currentColor"/>
+                <path d="M15 34L13.5 38M33 34L34.5 38" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-item__title">Уютная атмосфера</h3>
+            <p class="benefit-item__desc">Живые растения, тёплое дерево, ботанический арт и мягкий свет неона</p>
+          </article>
+
+          <article class="benefit-item reveal-up">
+            <div class="benefit-item__ring">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="13" fill="currentColor" fill-opacity="0.92"/>
+                <path d="M24 16.5V24.2L29.2 27.2" stroke="#44342B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-item__title">Быстрое обслуживание</h3>
+            <p class="benefit-item__desc">Внимательные бариста приготовят заказ с собой и в зал без ожидания</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. СЕКЦИЯ «НАШИ НОВИНКИ» (Шахматная сетка 4×2 строго по референсу и реальному меню High Five Coffee) -->
+    <section class="novelties" id="novelties" aria-labelledby="noveltiesTitle">
+      <div class="container">
+        <h2 class="display-heading reveal-up" id="noveltiesTitle">Наши новинки</h2>
+
+        <div class="novelties-chess-wrapper reveal-up">
+          <div class="novelties-track" id="noveltiesTrack" aria-label="Популярные авторские напитки High Five Coffee">
+            <!-- Позиция 1 из реального меню: Раф Малина и ваниль -->
+            <article class="novelty-pair novelty-pair--cream">
+              <div class="novelty-media">
+                <img src="assets/images/novelty-raspberry.jpg" alt="Раф Малина и ваниль с ягодной крошкой в тёмной керамической чашке" loading="lazy" />
+              </div>
+              <div class="novelty-card novelty-card--cream">
+                <div>
+                  <h3 class="novelty-card__title">Раф малина и ваниль</h3>
+                  <p class="novelty-card__desc">
+                    Самый любимый авторский раф наших гостей: нежные сливки, эспрессо на спешелти-зерне, ароматная ваниль и яркая ягодная кислинка малины.
+                  </p>
+                </div>
+                <div class="novelty-card__bottom">
+                  <span class="novelty-card__meta">350 мл • <strong>340 ₽</strong></span>
+                  <button type="button" class="link-btn js-open-preorder" data-drink="Раф «Малина и ваниль» (350 мл — 340 ₽)">Заказать →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Позиция 2 из реального меню: Бамбл на свежевыжатом соке -->
+            <article class="novelty-pair novelty-pair--cream">
+              <div class="novelty-media">
+                <img src="assets/images/novelty-tea.jpg" alt="Бамбл на свежевыжатом апельсиновом соке и авторский цитрусовый кофе" loading="lazy" />
+              </div>
+              <div class="novelty-card novelty-card--cream">
+                <div>
+                  <h3 class="novelty-card__title">Бамбл на свежем соке</h3>
+                  <p class="novelty-card__desc">
+                    Готовим круглый год на натуральном свежевыжатом апельсиновом фреше с карамельным балансом и двойным шотом яркого эспрессо.
+                  </p>
+                </div>
+                <div class="novelty-card__bottom">
+                  <span class="novelty-card__meta">450 мл • <strong>440 ₽</strong></span>
+                  <button type="button" class="link-btn js-open-preorder" data-drink="Бамбл на свежевыжатом соке (450 мл — 440 ₽)">Заказать →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Позиция 3 из реального меню (2-й ряд шахматки): Раф Инжир и Лаванда -->
+            <article class="novelty-pair novelty-pair--dark novelty-pair--reverse">
+              <div class="novelty-media">
+                <img src="assets/images/novelty-lavender.jpg" alt="Раф Инжир и Лаванда в тёмной чашке с цветочными нотами" loading="lazy" />
+              </div>
+              <div class="novelty-card novelty-card--dark">
+                <div>
+                  <h3 class="novelty-card__title">Раф инжир и лаванда</h3>
+                  <p class="novelty-card__desc">
+                    Нежный сливочный раф в стиле Прованс: медовая сладость спелого инжира, тонкий цветочный аромат лаванды и бархатный эспрессо.
+                  </p>
+                </div>
+                <div class="novelty-card__bottom">
+                  <span class="novelty-card__meta">350 мл • <strong>340 ₽</strong></span>
+                  <button type="button" class="link-btn link-btn--light js-open-preorder" data-drink="Раф «Инжир и лаванда» (350 мл — 340 ₽)">Заказать →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Позиция 4 из реального меню (2-й ряд шахматки): Анчан матча-латте Кокос -->
+            <article class="novelty-pair novelty-pair--dark novelty-pair--reverse">
+              <div class="novelty-media">
+                <img src="assets/images/novelty-anchan.jpg" alt="Цветочный голубой Анчан матча-латте Кокос с солёной карамелью" loading="lazy" />
+              </div>
+              <div class="novelty-card novelty-card--dark">
+                <div>
+                  <h3 class="novelty-card__title">Анчан матча-латте кокос</h3>
+                  <p class="novelty-card__desc">
+                    Цветочный голубой анчан-латте с кокосовой основой и нежной солёной карамелью — экзотическая мягкость и гармония вкуса.
+                  </p>
+                </div>
+                <div class="novelty-card__bottom">
+                  <span class="novelty-card__meta">350 мл • <strong>320 ₽</strong></span>
+                  <button type="button" class="link-btn link-btn--light js-open-preorder" data-drink="Анчан матча-латте Кокос (350 мл — 320 ₽)">Заказать →</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Стрелки мобильного свайп-слайдера -->
+          <div class="slider-controls novelties-slider-controls" aria-label="Навигация по новинкам">
+            <button type="button" class="slider-arrow" id="novPrev" aria-label="Предыдущий напиток">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-dots" id="novDots" aria-hidden="true">
+              <span class="slider-dot is-active"></span>
+              <span class="slider-dot"></span>
+              <span class="slider-dot"></span>
+              <span class="slider-dot"></span>
+            </div>
+            <button type="button" class="slider-arrow" id="novNext" aria-label="Следующий напиток">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="novelties__cta reveal-up">
+          <a href="#menu" class="btn btn--caramel btn--pill-wide">Все напитки</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. СЕКЦИЯ «СВЕЖАЯ ВЫПЕЧКА КАЖДЫЙ ДЕНЬ» (Точная композиция по референсу с изогнутыми линиями и текстами вдоль дуг!) -->
+    <section class="bakery" id="bakery" aria-labelledby="bakeryTitle">
+      <div class="container">
+        <h2 class="display-heading reveal-up" id="bakeryTitle">Свежая выпечка каждый день</h2>
+
+        <!-- Десктопная художественная сцена как на референсе -->
+        <div class="bakery-canvas reveal-up">
+          <!-- Непрерывные тонкие эллиптические дуги и подписи вдоль линий (<textPath>) -->
+          <svg class="bakery-arcs-svg" viewBox="0 0 1040 760" fill="none" aria-hidden="true">
+            <defs>
+              <!-- Дуга 1: вокруг круассана вправо-вверх -->
+              <path id="curveCroissant" d="M 338,92 C 445,48 595,58 612,120 C 628,178 465,226 285,268" />
+              <!-- Дуга 2: слева-снизу вокруг синнабона -->
+              <path id="curveCinnabon" d="M 132,355 C 102,442 208,522 392,462" />
+              <!-- Соединительная дуга вправо от синнабона к булочкам -->
+              <path id="curveBridge" d="M 638,365 C 765,365 825,428 748,485 C 675,538 515,548 458,608" />
+              <!-- Дуга 3: снизу-слева у шоколадной булочки -->
+              <path id="curveBun" d="M 458,608 C 436,668 505,722 668,704" />
+            </defs>
+
+            <!-- Отрисовка тонких изящных линий -->
+            <use href="#curveCroissant" stroke="rgba(247, 241, 234, 0.44)" stroke-width="1.15" />
+            <path d="M 285,268 C 192,292 148,322 132,355" stroke="rgba(247, 241, 234, 0.36)" stroke-width="1.15" />
+            <use href="#curveCinnabon" stroke="rgba(247, 241, 234, 0.46)" stroke-width="1.15" />
+            <use href="#curveBridge" stroke="rgba(247, 241, 234, 0.38)" stroke-width="1.15" />
+            <use href="#curveBun" stroke="rgba(247, 241, 234, 0.46)" stroke-width="1.15" />
+
+            <!-- Деликатные светящиеся точки на дугах -->
+            <circle cx="338" cy="92" r="2.6" fill="#E9C6A0" />
+            <circle cx="392" cy="462" r="2.6" fill="#E9C6A0" />
+            <circle cx="668" cy="704" r="2.6" fill="#E9C6A0" />
+
+            <!-- Изогнутые подписи вдоль дуг — точь-в-точь как на референсе -->
+            <text class="bakery-arc-text" dy="-10">
+              <textPath href="#curveCroissant" startOffset="3%">Круассан с бельгийским шоколадом</textPath>
+            </text>
+
+            <text class="bakery-arc-text" dy="19">
+              <textPath href="#curveCinnabon" startOffset="9%">Синнабон с корицей и сливочным кремом</textPath>
+            </text>
+
+            <text class="bakery-arc-text" dy="19">
+              <textPath href="#curveBun" startOffset="7%">Булочки с тёмным шоколадом</textPath>
+            </text>
+          </svg>
+
+          <!-- 1. КРУАССАН (верхний левый сектор) -->
+          <div class="bakery-item bakery-item--croissant">
+            <span class="bakery-bg-word" aria-hidden="true">КРУАССАН</span>
+            <img src="assets/images/pastry-croissant.png" alt="Слоёный круассан с бельгийским шоколадом" class="bakery-model bakery-model--croissant" loading="lazy" />
+            <p class="bakery-mobile-label">Круассан с бельгийским шоколадом</p>
+          </div>
+
+          <!-- 2. СИННАБОН (центральный сектор) -->
+          <div class="bakery-item bakery-item--cinnamon">
+            <span class="bakery-bg-word" aria-hidden="true">СИННАБОН</span>
+            <img src="assets/images/pastry-cinnamon.png" alt="Синнабон с корицей и шапкой сливочного крема" class="bakery-model bakery-model--cinnamon" loading="lazy" />
+            <p class="bakery-mobile-label">Синнабон с корицей и сливочным кремом</p>
+          </div>
+
+          <!-- 3. БУЛОЧКИ (нижний правый сектор) -->
+          <div class="bakery-item bakery-item--bun">
+            <span class="bakery-bg-word" aria-hidden="true">БУЛОЧКИ</span>
+            <img src="assets/images/pastry-bun.png" alt="Плетёная сдобная булочка с тёмным шоколадом" class="bakery-model bakery-model--bun" loading="lazy" />
+            <p class="bakery-mobile-label">Плетёные булочки с тёмным шоколадом</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ИНТЕРАКТИВНОЕ МЕНЮ («Ваш идеальный напиток» — только реальные позиции меню High Five Coffee!) -->
+    <section class="menu-section" id="menu" aria-labelledby="menuTitle">
+      <div class="container">
+        <h2 class="display-heading reveal-up" id="menuTitle">Ваш идеальный напиток</h2>
+
+        <!-- Табы-фильтры в стиле референса -->
+        <div class="menu-tabs reveal-up" role="tablist" aria-label="Категории меню High Five Coffee">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-category="classic">
+            Классический
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="raf">
+            Раф-кофе
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="signature">
+            Авторский
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="cold">
+            Холодный
+          </button>
+        </div>
+
+        <!-- 4 карточки напитков (чистый редакционный стиль референса без лишних рамок) -->
+        <div class="menu-carousel-wrap reveal-up">
+          <div class="menu-grid" id="menuGrid" role="tabpanel" aria-live="polite">
+            <article class="drink-card">
+              <div class="drink-card__media">
+                <img src="assets/images/menu-cappuccino.jpg" alt="Капучино на спешелти-зерне Бразилия" loading="lazy" />
+              </div>
+              <div class="drink-card__body">
+                <h3 class="drink-card__title">Капучино</h3>
+                <p class="drink-card__desc">Эспрессо на спешелти-зерне Бразилия с бархатным молоком и глянцевой микропеной.</p>
+                <div class="drink-card__footer">
+                  <span class="drink-card__volumes">300 мл • <strong>280 ₽</strong></span>
+                  <button type="button" class="drink-card__order js-open-preorder" data-drink="Капучино (300 мл — 280 ₽)">Заказать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="drink-card">
+              <div class="drink-card__media">
+                <img src="assets/images/menu-americano.jpg" alt="Двойной эспрессо на классическом или альтернативном зерне" loading="lazy" />
+              </div>
+              <div class="drink-card__body">
+                <h3 class="drink-card__title">Двойной эспрессо</h3>
+                <p class="drink-card__desc">Шоколадно-ореховая Бразилия или яркое зерно второй кофемолки: Эфиопия, Кения, Перу.</p>
+                <div class="drink-card__footer">
+                  <span class="drink-card__volumes">40 мл • <strong>180 ₽</strong></span>
+                  <button type="button" class="drink-card__order js-open-preorder" data-drink="Двойной эспрессо (40 мл — 180 ₽)">Заказать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="drink-card">
+              <div class="drink-card__media">
+                <img src="assets/images/novelty-caramel.jpg" alt="Американо свежей обжарки" loading="lazy" />
+              </div>
+              <div class="drink-card__body">
+                <h3 class="drink-card__title">Американо</h3>
+                <p class="drink-card__desc">Двойной эспрессо, разбавленный горячей водой — чистый и сбалансированный профиль.</p>
+                <div class="drink-card__footer">
+                  <span class="drink-card__volumes">250 мл • <strong>180 ₽</strong></span>
+                  <button type="button" class="drink-card__order js-open-preorder" data-drink="Американо (250 мл — 180 ₽)">Заказать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="drink-card">
+              <div class="drink-card__media">
+                <img src="assets/images/menu-flatwhite.jpg" alt="Флэт уайт с рисунком розетта" loading="lazy" />
+              </div>
+              <div class="drink-card__body">
+                <h3 class="drink-card__title">Флэт Уайт</h3>
+                <p class="drink-card__desc">Двойной эспрессо с небольшим количеством вспененного молока для яркого кофейного вкуса.</p>
+                <div class="drink-card__footer">
+                  <span class="drink-card__volumes">200 мл • <strong>270 ₽</strong></span>
+                  <button type="button" class="drink-card__order js-open-preorder" data-drink="Флэт Уайт (200 мл — 270 ₽)">Заказать</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Мобильные кнопки свайпа < > -->
+          <div class="slider-controls menu-slider-controls" aria-label="Навигация по карточкам меню">
+            <button type="button" class="slider-arrow" id="menuPrev" aria-label="Предыдущий напиток">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-dots" id="menuDots" aria-hidden="true">
+              <span class="slider-dot is-active"></span>
+              <span class="slider-dot"></span>
+              <span class="slider-dot"></span>
+              <span class="slider-dot"></span>
+            </div>
+            <button type="button" class="slider-arrow" id="menuNext" aria-label="Следующий напиток">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ПРОМО-БЛОК / ПОЧЕМУ МЫ И ЧАСЫ РАБОТЫ (в стиле второго и третьего референсов) -->
+    <section class="promo-section" id="promo" aria-labelledby="promoHeading">
+      <!-- Двухцветная полоса в духе референса 2: Тёмный кофейный блок + Светлый информационный блок -->
+      <div class="split-feature reveal-up">
+        <div class="split-feature__dark">
+          <div class="split-feature__text">
+            <span class="split-feature__kicker">Обжарщики Сова • QQ • Harvest</span>
+            <h2 class="split-feature__title" id="promoHeading">Зерно, в которое влюбляешься</h2>
+            <p class="split-feature__desc">
+              Ежедневно обновляем сорта на фильтр-кофе: Кения, Эфиопия, Руанда, Бурунди, Индонезия и анаэробная Бразилия. Поможем выбрать чашку под ваше настроение.
+            </p>
+            <button type="button" class="btn btn--cream-pill js-open-preorder" data-drink="Фильтр-кофе дня (250 мл — 230 ₽)">
+              Фильтр дня • 230 ₽
+            </button>
+          </div>
+          <div class="split-feature__cup">
+            <img src="assets/images/menu-raf.jpg" alt="Чашка спешелти-кофе с латте-артом" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="split-feature__light">
+          <svg class="split-feature__arc" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M10 15 Q 95 25 108 105" stroke="rgba(30, 22, 19, 0.28)" stroke-width="1.4" />
+          </svg>
+          <span class="split-feature__label">Часы работы и локация</span>
+          <h3 class="split-feature__hours">Ежедневно с 10:00 до 22:00</h3>
+          <p class="split-feature__addr">
+            г. Сергиев Посад, ул. Вознесенская, 32А (1 этаж, ТРК «Счастливая 7Я»). Готовим с собой и в уютном зелёном зале.
+          </p>
+          <div class="split-feature__btns">
+            <button type="button" class="btn btn--espresso-pill js-open-preorder" data-drink="Предзаказ к приходу">
+              Быстрый предзаказ
+            </button>
+            <a href="#hero" class="btn btn--outline-dark js-scroll-to-map">Открыть карту</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Две промо-карточки (Утренний дуэт и Любимые рафы) -->
+      <div class="container promo-cards-wrap">
+        <div class="promo-duo reveal-up">
+          <article class="promo-banner">
+            <img src="assets/images/promo-combo.jpg" alt="Свежий круассан и чашка капучино" class="promo-banner__img" loading="lazy" />
+            <div class="promo-banner__overlay">
+              <span class="promo-banner__tag">Утренний ритуал</span>
+              <h3 class="promo-banner__title">Кофе + свежая выпечка с витрины</h3>
+              <p class="promo-banner__text">Капучино или фильтр-кофе в паре со слоёным круассаном и десертами ручной работы.</p>
+              <button type="button" class="btn btn--caramel btn--sm js-open-preorder" data-drink="Капучино 300 мл + свежая выпечка">
+                Забронировать к приходу
+              </button>
+            </div>
+          </article>
+
+          <article class="promo-banner">
+            <img src="assets/images/promo-twocups.jpg" alt="Две чашки кофе с латте-артом" class="promo-banner__img" loading="lazy" />
+            <div class="promo-banner__overlay">
+              <span class="promo-banner__tag promo-banner__tag--green">Встречи с друзьями</span>
+              <h3 class="promo-banner__title">Авторские рафы и матча на кокосе</h3>
+              <p class="promo-banner__text">Попробуйте хиты High Five: раф «Малина и ваниль», «Инжир и лаванда» или голубой Анчан-латте.</p>
+              <button type="button" class="btn btn--caramel btn--sm js-open-preorder" data-drink="Раф «Малина и ваниль» + Анчан матча-латте">
+                Выбрать напитки
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ЗАГЛЯНИТЕ К НАМ СЕГОДНЯ — ГАЛЕРЕЯ И ОТЗЫВЫ ГОСТЕЙ (в стиле референса 2) -->
+    <section class="reviews-section" id="reviews" aria-labelledby="visitTodayTitle">
+      <div class="container">
+        <!-- Верхний ряд: Приглашение + 4 квадратных фото интерьера и напитков -->
+        <div class="visit-today-row reveal-up">
+          <div class="visit-today-intro">
+            <div class="yandex-pill">
+              <span class="ya-pin">Я</span>
+              <span>Хорошее место • Рейтинг 5.0</span>
+            </div>
+            <h2 class="visit-today-intro__title" id="visitTodayTitle">Загляните к нам сегодня</h2>
+            <p class="visit-today-intro__desc">
+              Уютный светлый зал в центре Сергиева Посада с неоновыми ладонями High Five, живыми растениями и десертной витриной.
+            </p>
+            <div class="visit-today-intro__actions">
+              <a href="https://yandex.ru/maps/?ll=38.133178%2C56.303876&z=17&pt=38.133178,56.303876,pm2rdm"
+                 target="_blank" rel="noopener noreferrer" class="btn btn--espresso-pill">
+                Яндекс Карты ↗
+              </a>
+              <button type="button" class="btn btn--outline-dark js-open-preorder" data-drink="Капучино (300 мл — 280 ₽)">
+                Предзаказ
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img src="assets/images/interior-neon.jpg" alt="Интерьер High Five Coffee на Вознесенской, 32А: неоновый знак двух ладоней и растения" loading="lazy" />
+              <figcaption class="gallery-item__cap">Тёплый неон High Five</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/menu-cappuccino.jpg" alt="Капучино с сердечком латте-арта" loading="lazy" />
+              <figcaption class="gallery-item__cap">Капучино • 280 ₽</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/interior-guests.jpg" alt="Гости у витрины десертов High Five Coffee" loading="lazy" />
+              <figcaption class="gallery-item__cap">Живой зал и витрина</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/novelty-anchan.jpg" alt="Анчан матча-латте Кокос" loading="lazy" />
+              <figcaption class="gallery-item__cap">Анчан матча Кокос • 320 ₽</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Лаконичная полоса из 3 реальных отзывов гостей с разделителями (как в референсе 2) -->
+        <div class="reviews-strip reveal-up">
+          <article class="review-item">
+            <div class="review-avatar review-avatar--terracotta" aria-hidden="true">АК</div>
+            <div class="review-body">
+              <div class="review-body__head">
+                <h3 class="review-body__name">Анна Ковалёва</h3>
+                <span class="review-body__stars" aria-label="5 из 5">★★★★★</span>
+              </div>
+              <p class="review-body__text">
+                «Лучший кофе в Сергиевом Посаде! Раф "Малина и ваниль" — просто любовь, не приторный, с настоящей ягодной кислинкой. Девушки-бариста всегда очень приветливые и помогают выбрать зерно.»
+              </p>
+            </div>
+          </article>
+
+          <article class="review-item">
+            <div class="review-avatar review-avatar--forest" aria-hidden="true">МС</div>
+            <div class="review-body">
+              <div class="review-body__head">
+                <h3 class="review-body__name">Михаил Смирнов</h3>
+                <span class="review-body__stars" aria-label="5 из 5">★★★★★</span>
+              </div>
+              <p class="review-body__text">
+                «Захожу на Вознесенскую почти каждый день за фильтром — постоянно привозят интересные лоты Кении, Эфиопии и анаэробной Бразилии. Уютный интерьер с растениями и неоновыми ладошками.»
+              </p>
+            </div>
+          </article>
+
+          <article class="review-item">
+            <div class="review-avatar review-avatar--espresso" aria-hidden="true">ЕВ</div>
+            <div class="review-body">
+              <div class="review-body__head">
+                <h3 class="review-body__name">Елена Волкова</h3>
+                <span class="review-body__stars" aria-label="5 из 5">★★★★★</span>
+              </div>
+              <p class="review-body__text">
+                «Обожаю их бамбл на свежевыжатом апельсиновом соке и раф "Инжир и лаванда"! Вкусные свежие десерты на витрине, чистота и очень тёплая атмосфера — заслуженное "Хорошее место" 5.0.»
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER (Подвал, 4 колонки с оригинальным логотипом и реальными контактами) -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a href="#top" class="official-logo official-logo--footer" aria-label="High Five Coffee">
+            <svg class="official-logo__hands" viewBox="32 2 62 53" aria-hidden="true">
+              <use href="#official-high-five-hands" filter="url(#neon-glow)" />
+            </svg>
+            <span class="official-logo__wordmark">
+              <span class="official-logo__title">HIGH FIVE</span>
+              <span class="official-logo__sub" aria-hidden="true"><span>c</span><span>o</span><span>f</span><span>f</span><span>e</span><span>e</span></span>
+            </span>
+          </a>
+          <p class="footer-slogan">
+            Дружелюбная городская спешелти-кофейня в Сергиевом Посаде. Варим с душой на зерне лучших обжарщиков и всегда рады дать пять вашему отличному дню.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Наше меню</h3>
+          <ul class="footer-links">
+            <li><a href="#menu" data-select-tab="classic">Классический кофе</a></li>
+            <li><a href="#menu" data-select-tab="raf">Фирменные рафы и латте</a></li>
+            <li><a href="#menu" data-select-tab="signature">Фильтр и Анчан-матча</a></li>
+            <li><a href="#menu" data-select-tab="cold">Бамбл, колдбрю и тоники</a></li>
+            <li><a href="#bakery">Свежая выпечка и десерты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Контакты</h3>
+          <ul class="footer-contacts">
+            <li>
+              <span class="footer-contacts__label">Адрес:</span>
+              <span>г. Сергиев Посад, ул. Вознесенская, 32А (1 этаж, ТРК «Счастливая 7Я»)</span>
+            </li>
+            <li>
+              <span class="footer-contacts__label">Часы работы:</span>
+              <span>Ежедневно 10:00 – 22:00</span>
+            </li>
+            <li>
+              <span class="footer-contacts__label">Телефон:</span>
+              <a href="tel:+79031034070">+7 (903) 103-40-70</a>
+            </li>
+          </ul>
+
+          <div class="footer-socials">
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram</a>
+            <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" class="social-pill">VK</a>
+            <a href="https://yandex.ru/maps/?ll=38.133178%2C56.303876&z=17&pt=38.133178,56.303876,pm2rdm" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <span class="ya-dot">Я</span> Карты
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Новости и свежие лоты</h3>
+          <p class="footer-sub-desc">
+            Подпишитесь, чтобы первыми узнавать о новых сортах фильтра, сезонных рафах и акциях кофейни.
+          </p>
+          <form class="subscribe-form" id="subscribeForm" novalidate>
+            <label for="subscribeEmail" class="sr-only">Ваш e-mail</label>
+            <div class="subscribe-form__field">
+              <input type="email" id="subscribeEmail" name="email" placeholder="Ваш e-mail" required autocomplete="email" />
+              <button type="submit" class="btn btn--caramel subscribe-form__btn">Ок</button>
+            </div>
+            <p class="subscribe-form__msg" id="subscribeMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 High Five Coffee • Сергиев Посад, ул. Вознесенская, 32А</p>
+        <p>Рейтинг 5.0 «Хорошее место» на Яндекс Картах</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО БЫСТРОГО ПРЕДЗАКАЗА -->
+  <div class="modal-backdrop" id="preorderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Закрыть окно">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div class="modal-card__head">
+        <span class="modal-eyebrow">High Five Coffee • Вознесенская, 32А</span>
+        <h3 class="modal-card__title" id="modalTitle">Предзаказ к приходу</h3>
+        <p class="modal-card__sub">Приготовим выбранный напиток из нашего меню точно к вашему визиту.</p>
+      </div>
+
+      <form class="preorder-form" id="preorderForm">
+        <div class="form-group">
+          <label for="orderDrink">Напиток из меню</label>
+          <input type="text" id="orderDrink" name="drink" value="Раф «Малина и ваниль» (350 мл — 340 ₽)" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderMilk">Зерно / молоко</label>
+            <select id="orderMilk" name="milk">
+              <option value="Классическое молоко • Бразилия">Классическое молоко</option>
+              <option value="Кокосовое молоко">Кокосовое молоко</option>
+              <option value="Овсяное молоко">Овсяное молоко</option>
+              <option value="Миндальное молоко">Миндальное молоко</option>
+              <option value="Без молока (альтернативное зерно)">Без молока (Эфиопия / Кения)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="orderTime">Через сколько будете</label>
+            <select id="orderTime" name="time">
+              <option value="Через 10 минут">Через 10 минут</option>
+              <option value="Через 15 минут">Через 15 минут</option>
+              <option value="Через 30 минут">Через 30 минут</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderName">Ваше имя</label>
+            <input type="text" id="orderName" name="name" placeholder="Анна" required />
+          </div>
+          <div class="form-group">
+            <label for="orderPhone">Телефон</label>
+            <input type="tel" id="orderPhone" name="phone" placeholder="+7 (903) 000-00-00" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--caramel btn--full">Отправить бариста</button>
+        <p class="preorder-form__status" id="preorderStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
